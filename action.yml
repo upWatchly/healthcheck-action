@@ -1,0 +1,13 @@
+name: Upwatchly Healthcheck
+description: Report a successful scheduled job to Upwatchly so missed runs trigger an alert.
+author: Upwatchly
+branding:
+  icon: heart
+  color: green
+inputs:
+  ping-url:
+    description: Private HTTPS ping URL copied from the Upwatchly healthcheck
+    required: true
+runs:
+  using: node24
+  main: main.mjs
