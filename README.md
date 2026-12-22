@@ -26,3 +26,7 @@ A successful response means the ingestion queue accepted the ping. Check the fir
 ## Development
 
 Run `node --test` with Node.js 24. Tests use a simulated ingestion endpoint.
+
+## License
+
+[MIT](LICENSE)
